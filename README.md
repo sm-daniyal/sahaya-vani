@@ -122,7 +122,6 @@ flowchart TB
     TTS --> SPK["Browser Playback Queue<br/>AudioBufferSourceNode"]
     CONF --> EMR["WebSocket EMR Push<br/>/ws/emr -> React 19 Dashboard"]
 ```
-
 </details>
 
 <details>
@@ -138,8 +137,7 @@ stateDiagram-v2
         CheckKeywords --> EvaluateConfidence
         EvaluateConfidence --> RouteIntent
     }
-
-    IntentClassifier --> SmallTalk: Greeting / Farewell / Info
+ IntentClassifier --> SmallTalk: Greeting / Farewell / Info
     SmallTalk --> IntentClassifier: Follow-up Turn
     
     IntentClassifier --> SafetyCheck: Book Appointment / Symptoms
