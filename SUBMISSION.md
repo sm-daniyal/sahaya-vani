@@ -26,14 +26,11 @@
 ## Verification Commands
 
 To verify all deliverables locally:
-
 ```bash
 # 1. Run full automated test suite (102 tests, all passing):
 pytest -c backend/pytest.ini backend/tests -q
-
 # 2. Build production React 19 frontend:
 cd frontend && npm run build
-
 # 3. View the presentation deck:
 # Open frontend/public/slides.html in any browser or visit http://localhost:5173/slides.html
 ```
